@@ -155,7 +155,7 @@ api.interceptors.response.use(
       return Promise.reject(error);
     }
 
-    // Handle 429 Too Many Requests (rate limiting)
+    // Handle 429 Too Many Requests 
     if (status === 429) {
       toast.error("Too many requests. Please try again later.");
       return Promise.reject(error);
