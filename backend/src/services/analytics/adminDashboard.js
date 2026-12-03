@@ -212,7 +212,7 @@ export const getAdminDashboard = async (timeRange = "day") => {
       },
     };
   } catch (error) {
-  //  console.error("Admin dashboard error:", error);
+    console.error("Admin dashboard error:", error);
     return {
       success: false,
       error: error.message,
@@ -418,7 +418,7 @@ export const getStudentProgress = async (
       },
     };
   } catch (error) {
-    console.error("Student progress error:", error);
+    // console.error("Student progress error:", error);
     return {
       success: false,
       error: error.message,
