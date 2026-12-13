@@ -210,7 +210,7 @@ export const checkImmediateAchievements = async (
           break;
 
         case "subject_master":
-          // Check if we have subject mastery data from current exam (with 5+ questions)
+          // Check if we have subject mastery data from current exam (with more than 5 questions)
           if (subjectMasterData) {
             shouldAward = true;
             progress = 100;
