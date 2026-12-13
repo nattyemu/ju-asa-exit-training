@@ -436,7 +436,7 @@ export const sendSystemAnnouncementToAll = async (announcementData) => {
 };
 
 /**
- * Get user notification preferences (simplified - always enabled for now)
+ * Get user notification preferences (simplified - always enabled)
  */
 export const getUserNotificationPreferences = async (userId) => {
   return {
