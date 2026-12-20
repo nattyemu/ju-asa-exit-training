@@ -19,7 +19,7 @@ const profileStorage = new CloudinaryStorage({
 // Create multer upload middleware for profiles
 export const uploadProfileImage = multer({
   storage: profileStorage,
-  limits: { fileSize: 5 * 1024 * 1024 }, // 5MB
+  limits: { fileSize: 5 * 1024 * 1024 }, // 5MB max
 });
 
 // Delete image function (for future use)
@@ -27,7 +27,7 @@ export const deleteImage = async (publicId) => {
   try {
     return await cloudinary.uploader.destroy(publicId);
   } catch (error) {
-// console.log(error)
+ console.log(error)
     throw error;
   }
 };
