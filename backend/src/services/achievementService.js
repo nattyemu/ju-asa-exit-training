@@ -118,7 +118,7 @@ export const checkImmediateAchievements = async (
     }
 
     // Check consistent_performer (we need current exam score)
-    // If this exam score is ≥80, add to count
+    // If this exam score is ≥80, add to count to it
     const currentHighScore = examScore >= 80 ? 1 : 0;
     const totalHighScores = highScores + currentHighScore;
 
