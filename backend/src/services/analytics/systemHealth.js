@@ -387,6 +387,7 @@ const getPerformanceMetrics = async () => {
       ],
     };
   } catch (error) {
+console.log(error)
     return {
       error: `Failed to get performance metrics: ${error.message}`,
     };
@@ -441,6 +442,7 @@ const getErrorMetrics = async (since) => {
       },
     };
   } catch (error) {
+console.log(error)
     return {
       error: `Failed to get error metrics: ${error.message}`,
     };
