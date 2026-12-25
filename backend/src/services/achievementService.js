@@ -83,7 +83,7 @@ export const checkImmediateAchievements = async (
     const totalStudyTime = parseInt(stats.total_study_time) || 0;
     const topRankCount = parseInt(stats.top_rank_count) || 0;
 
-    // Check quick_learner (for this specific exam)
+    
     const isQuickLearner = session.timeSpent <= session.examDuration / 2;
 
     // Check subject_master (for this specific exam)
@@ -118,7 +118,7 @@ export const checkImmediateAchievements = async (
     }
 
     // Check consistent_performer (we need current exam score)
-    // If this exam score is ≥80, add to count
+    // If this exam score is ≥80, add to count to it
     const currentHighScore = examScore >= 80 ? 1 : 0;
     const totalHighScores = highScores + currentHighScore;
 
@@ -296,7 +296,9 @@ export const checkImmediateAchievements = async (
       },
     };
   } catch (error) {
+
  console.log(error)
+
     return {
       success: false,
       error: error.message,
@@ -330,7 +332,7 @@ const getSubjectMasteryAcrossAllExams = async (studentId) => {
 
     return subjectMastery;
   } catch (error) {
-     // console.error("Get subject mastery across all exams error:", error);
+     console.error("Get subject mastery across all exams error:", error);
     return [];
   }
 };
@@ -520,7 +522,9 @@ export const checkDelayedAchievements = async (studentId) => {
       },
     };
   } catch (error) {
-  console.error("Check delayed achievements error:", error);
+
+  // console.error("Check delayed achievements error:", error);
+
     return {
       success: false,
       error: error.message,
