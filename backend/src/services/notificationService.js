@@ -139,7 +139,7 @@ export const sendExamReminders = async (examId = null) => {
       },
     };
   } catch (error) {
-   console.error("Exam reminders error:", error);
+ //  console.error("Exam reminders error:", error);
     return {
       success: false,
       error: error.message,
@@ -273,7 +273,7 @@ export const getUnstartedExamStats = async () => {
       .where(and(eq(users.role, "STUDENT"), eq(users.isActive, true)));
 
     const totalActiveStudents = totalActiveStudentsResult[0]?.count || 0;
-     console.log(`Total active students: ${totalActiveStudents}`);
+   //  console.log(`Total active students: ${totalActiveStudents}`);
 
     // Get unstarted counts for each exam
     const stats = [];
